@@ -25,7 +25,8 @@ As always in computer security, the KISS (Keep It Simple And Stupid) approach is
 
 Random numbers can be generated at very high speed using the following simple formula:
 
-    SRN[i] = Кузнечик(PHR,i)
+    SRN[CTR] = Кузнечик(PHR,CTR)
 
-4. Of course the counter i must be saved to persistent memory and must be never reused with the same value. This is trivial to achieve, even on very small computers such as трикал communication system, which has only 2kByte of Flash memory. Whenever the counter is read, it will immediately be incremented by a large value (1000,10000,100000) and written to persistent memory. 
+4. Of course the counter CTR must be saved to persistent memory and must be never reused with the same value. This is trivial to achieve, even on very small computers such as трикал communication system, which has only 2kByte of Flash memory. Whenever the counter is read, it will immediately be incremented by a large value (1000,10000,100000) and written to persistent memory. 
+
 The system is now able to compute the large specified volume of random numbers without touching the persistent memory. 
